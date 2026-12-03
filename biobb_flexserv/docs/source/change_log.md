@@ -16,19 +16,19 @@
 * [DOCS] `pcz_bfactor`, `pcz_hinges`, `pcz_lindemann`, `pcz_similarity` and `pcz_zip`: the documented defaults are the values the blocks use (`eigenvector` 1, `method` `Bfactor_slope`, and None for `mask`, `amplifying_factor` and `variance`).
 * [UPDATE] Python 3.11 to 3.13.
 
-## What's new in version [5.3.0](https://github.com/bioexcel/biobb_amber/releases/tag/v5.3.0)?
+## What's new in version [5.3.0](https://github.com/bioexcel/biobb_flexserv/releases/tag/v5.3.0)?
 
 ### Changes
 
 * [UPDATE] Update to biobb_common 5.3.1
 
-## What's new in version [5.2.1](https://github.com/bioexcel/biobb_amber/releases/tag/v5.2.1)?
+## What's new in version [5.2.1](https://github.com/bioexcel/biobb_flexserv/releases/tag/v5.2.1)?
 
 ### Changes
 
 * [UPDATE] Update to biobb_common 5.2.2
 
-## What's new in version [5.2.0](https://github.com/bioexcel/biobb_amber/releases/tag/v5.2.0)?
+## What's new in version [5.2.0](https://github.com/bioexcel/biobb_flexserv/releases/tag/v5.2.0)?
 
 ### Changes
 
