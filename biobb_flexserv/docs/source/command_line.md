@@ -448,7 +448,7 @@ Command:
 ```python
 pcz_bfactor -h
 ```
-    usage: pcz_bfactor [-h] [-c CONFIG] -i INPUT_PCZ_PATH --output_dat_path OUTPUT_DAT_PATH [--output_pdb_path OUTPUT_PDB_PATH]
+    usage: pcz_bfactor [-h] [-c CONFIG] -i INPUT_PCZ_PATH --output_dat_path OUTPUT_DAT_PATH --output_pdb_path OUTPUT_PDB_PATH
     
     Extract residue bfactors x PCA mode from a compressed PCZ file.
     
@@ -462,8 +462,6 @@ pcz_bfactor -h
                             Input compressed trajectory file. Accepted formats: pcz.
       --output_dat_path OUTPUT_DAT_PATH
                             Output Bfactor x residue x PCA mode file. Accepted formats: dat, txt, csv.
-    
-    optional arguments:
       --output_pdb_path OUTPUT_PDB_PATH
                             Output PDB with Bfactor x residue x PCA mode file. Accepted formats: pdb.
 ### I / O Arguments

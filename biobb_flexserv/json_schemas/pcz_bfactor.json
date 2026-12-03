@@ -18,7 +18,8 @@
     },
     "required": [
         "input_pcz_path",
-        "output_dat_path"
+        "output_dat_path",
+        "output_pdb_path"
     ],
     "properties": {
         "input_pcz_path": {
